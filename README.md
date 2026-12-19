@@ -90,3 +90,6 @@ evals/          casos para avaliar a skill
 - A sonda não testa leitor de tela, foco por teclado nem contraste sobre imagem.
 - Os casos em `evals/` estão definidos, mas ainda não foram executados.
 - A skill é escrita em português do Brasil.
+
+## Licença
+[MIT](LICENSE).
