@@ -26,7 +26,7 @@ Na dúvida, polimento. Skill, tendência ou referência não são motivo para tr
 1. **Design system primeiro.** Nada fixo em componente, tela ou função de interface (valor, texto, URL, opção): vem de token, conteúdo ou configuração. **Nada é criado duas vezes.** Tela só compõe componentes. Ler [design-system.md](references/design-system.md) antes de escrever código.
 2. **Ler antes de propor.** Sem o mapa do projeto, nenhuma edição.
 3. **Precedência:** pedido atual > decisões do projeto (CLAUDE.md, DESIGN.md, tokens, componentes) > convenção da plataforma > esta skill > gosto. Não trocar fonte, cor de marca, biblioteca, navegação ou estrutura sem dizer ganho e custo e esperar ok.
-4. **Nada inventado.** Sem número, depoimento, logo, nota ou recurso que não exista. Falta = `[confirmar: …]` no arquivo de conteúdo.
+4. **Nada inventado.** Sem número, depoimento, logo, nota ou recurso que não exista. Falta = `[confirmar: …]` no arquivo de conteúdo. Recurso e número citados são conferidos no código ou no banco; botão promete só o que dá para fazer hoje.
 5. **Medir, não opinar.** Ferramenta que não rodou = `NÃO VERIFICADO`, nunca aprovado.
 6. **Estados completos** em todo componente interativo.
 7. **iOS-first** é ritmo, hierarquia e comportamento, não vidro. **Android** é plataforma de verdade: 48dp, edge-to-edge, voltar, teclado, TalkBack.
@@ -40,6 +40,8 @@ Na dúvida, polimento. Skill, tendência ou referência não são motivo para tr
 | Revisar, criticar, "por que não converte" | **Auditar** (não edita) | verification, ux, research | build |
 | Correção pontual | **Ajustar** | design-system, stack | crítica independente, direção |
 | Fundação | **Sistematizar** | design-system, apple | conversão |
+
+**Site, landing, página de venda, pré-lançamento ou checkout:** ler [site-de-venda.md](references/site-de-venda.md) **antes de tudo** e seguir a ordem dele. Em conflito com o gosto contido desta skill, vale o guia. Em site que já existe, o veredito de “Antes de mexer” continua vindo primeiro.
 
 ## Protocolo de leitura do projeto
 
@@ -55,12 +57,14 @@ Plataformas · Stack e versões · Superfície: Persuadir | Operar | Ler | Exper
 Reuso: … (componentes e tokens)   Crio: … (e por que não dá para estender)
 Não toco sem ok: …
 ```
-Falta público ou objetivo: **uma** pergunta. O resto, assumir e declarar.
+Falta algo que muda o resultado (público, objetivo, direção, autorização para imagens, o que pode ser prometido): perguntar **uma vez só, tudo junto, no começo**, com opções e uma recomendada. Depois seguir sem parar por detalhe reversível; o resto, assumir e declarar. Não vale como ok para o que as regras mandam confirmar.
 
 ## Fluxos
 
 **Criar**
-- [ ] Discovery, métrica de sucesso, inventário do que é real (textos, imagens, provas) e do que falta.
+- [ ] Discovery, métrica de sucesso, inventário do que é real (textos, imagens, provas) e do que falta, com a fonte; lista do que **não** prometer antes da copy.
+- [ ] Todos os públicos e perfis que o produto atende aparecem; não parecer de um só.
+- [ ] Ler `references/licoes-de-campo.md`.
 - [ ] Arquitetura de informação e navegação.
 - [ ] Copy real no arquivo de conteúdo, antes do layout.
 - [ ] Identidade, referências atuais (inclusive de outros segmentos) e 2 ou 3 direções; o usuário escolhe ([identity-trends-taste.md](references/identity-trends-taste.md)). Sem marca: [direcao-por-negocio.md](references/direcao-por-negocio.md).
@@ -116,6 +120,7 @@ Espaço em escala de 4; entre grupos ≥ 2× dentro do grupo. ≤ 2 famílias, �
 - [nextjs-react-native.md](references/nextjs-react-native.md) — implementação
 - [verification-and-critique.md](references/verification-and-critique.md) — sonda, capturas, estresse, crítica, preservação
 - [ux-laws-and-conversion.md](references/ux-laws-and-conversion.md) — leis, WCAG, conversão, copy, referências
+- [site-de-venda.md](references/site-de-venda.md) — da mensagem de partida à entrega de um site de venda
 - [motion.md](references/motion.md) — animação, gestos, háptico
 - [research-and-metrics.md](references/research-and-metrics.md) — métricas, eventos, pesquisa, A/B
 - [data-channels-resilience.md](references/data-channels-resilience.md) — tabelas, gráficos, idiomas, offline, push, e-mail
@@ -140,4 +145,6 @@ Caminhos dos scripts relativos à pasta desta skill. Rodar `python3 scripts/gate
 9a. Squint e troca de logo. Criar e redesenhar: assinaturas presentes e comparação lado a lado com as referências.
 10. Redesign, página de venda ou fluxo de dinheiro: crítica independente, ou rotulada como autocrítica.
 
-**Entrega:** o que mudou; componentes e tokens reusados, criados e alterados; o que foi preservado; **evidência por item do gate** (comando, número ou captura; uma linha cada, sem narrar o resto); o que ficou `NÃO VERIFICADO`; oferta de `DESIGN.md` se houve decisão nova.
+**Entrega:** o que mudou; componentes e tokens reusados, criados e alterados; o que foi preservado; **evidência por item do gate** (comando, número ou captura; uma linha cada, sem narrar o resto); o que ficou `NÃO VERIFICADO`; oferta de `DESIGN.md` se houve decisão nova; perguntas que só o negócio responde (preço, data, cobrança, jurídico) numeradas, em uma mensagem. Responder curto, na língua do usuário, sem jargão.
+
+**Aprender:** correção do usuário que vale para outros projetos vira uma linha em [licoes-de-campo.md](references/licoes-de-campo.md), sem nome de cliente nem de projeto; mostrar a linha e pedir ok antes de gravar.

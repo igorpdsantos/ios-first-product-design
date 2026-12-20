@@ -14,6 +14,10 @@ Níveis de evidência, sempre declarados: **aparelho > simulador/emulador > nave
 - Android: `adb exec-out screencap -p > out.png`.
 - Anotar os ajustes antes e **restaurar** depois. Um simulador ou emulador por vez; encerrar só o que você abriu.
 
+- Capturar **cada tela ou página inteira**, não só o topo; seções fixas, animadas ou de rolagem lateral precisam ser abertas na captura.
+- Várias páginas: conferir links e âncoras, e que nome do CTA, preço, promessa e créditos são iguais em todas.
+- Link publicado: conferir que corresponde aos arquivos depois da última mudança (comparar hash).
+
 ## 3. Dados de estresse
 Para cada valor que a tela mostra, achar o limite no schema ou na validação e testar:
 - texto: nome de 1 letra, 100+ caracteres, e-mail longo sem espaço, emoji, tradução 30–40% maior;

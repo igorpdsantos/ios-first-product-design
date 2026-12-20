@@ -12,6 +12,8 @@ Levantar no projeto e, se faltar, perguntar de uma vez:
 - 3 adjetivos que são o produto e 2 que ele não é;
 - o que o público já usa e admira.
 
+Nome de marca bicolor é sempre bicolor. Um motivo da marca (mascote, forma) aparece em um ou dois lugares, nunca espalhado. **Logo é outro projeto:** usar o nome em boa tipografia e só abrir estudo se pedirem.
+
 Definir **1 ou 2 assinaturas** reconhecíveis (um tratamento de título, um formato de card, um jeito de mostrar número, um momento de movimento, um uso de foto). Cada assinatura vira token ou componente. Mais que duas viram ruído.
 
 ## 2. Referências atuais

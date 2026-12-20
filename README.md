@@ -18,6 +18,7 @@ Princípios:
 - Redesenhar muda a montagem da tela sem mexer em lógica nem funções, e cada tela usa só o que ela já tem.
 - Nada inventado: sem número, depoimento ou recurso que não exista.
 - Medir em vez de opinar: o que não foi verificado é declarado como não verificado.
+- Site de venda tem guia próprio ([references/site-de-venda.md](references/site-de-venda.md)), da primeira mensagem até a entrega.
 
 ## Instalação
 

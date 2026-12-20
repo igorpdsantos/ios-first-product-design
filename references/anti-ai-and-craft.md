@@ -57,6 +57,7 @@ Fugir do roxo costuma cair em um destes. Todos denunciam igual quando não têm 
 
 ## 5. Cor
 - Papéis antes de matiz: `bg`, `surface`, `surface-2`, `text`, `text-muted`, `border`, `accent`, `on-accent`, `danger`, `success`, `warning`. Componente usa papel, nunca hex (`design-system.md`).
+- Com marca definida, só as cores dela: acento novo “para dar vida” não entra sem pedido. Vida vem de foto, tipografia e montagem, não de saturação; tudo em pastel claro também fica apagado.
 - Proporção de partida: neutros dominam, acento ≈ 10% da área ou menos.
 - Significado de cor muda com cultura e contexto; estado nunca depende só dela (somar ícone ou texto).
 - Gradiente entre tons claro e escuro interpola pelo cinza. Usar 3–4 paradas com a cor principal no meio (ex.: 0% muito clara, 35% clara, 70% principal, 100% escura) ou `linear-gradient(in oklch, …)`.
@@ -94,6 +95,10 @@ Atenção: o azul de sistema `#0088FF` com texto branco dá **3,52:1**; serve pa
 - Hierarquia: tamanho, posição, espaço, contraste, nessa ordem de tentativa. Um protagonista por tela.
 - Ícones: SF Symbols no iOS, Material Symbols no Android, um conjunto só na web (o do projeto). Ícone sem texto só se for universal, e sempre com rótulo acessível.
 - Imagem: real, com `width`/`height` reservados; texto sobre foto exige scrim e contraste medido no pior pixel.
+- Pessoas e atividades: foto real (banco gratuito, com autorização para baixar). Pessoa gerada por IA lê como falsa. Montar folha de miniaturas, **olhar** e escolher uma por assunto; conferir rosto e corpo no corte final e marca de terceiro.
+- Arte de um cartão fala do assunto daquele cartão; enfeite genérico repetido não conta.
+- Ilustração complexa em SVG à mão ou vetorização automática costuma sair pobre: delegar ao modelo mais forte em desenho ou não usar.
+- Foto nunca tapa informação nem estica (`object-fit: cover` com altura definida).
 
 ## 8. Motion
 Regras em `motion.md`. Não usar em produto de uso diário: botão magnético, texto que "decifra", coração líquido, troca de tema em respingo, carrossel com blur. Cabem em *Experiência*.
